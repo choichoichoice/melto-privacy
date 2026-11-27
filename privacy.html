@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>멜토 (Melto) 개인정보처리방침 · Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f6fafc;
+      --surface: #ffffff;
+      --line: #e1eaf0;
+      --fg: #17232e;
+      --muted: #556877;
+      --accent: #1fa7e8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e1820;
+        --surface: #16222c;
+        --line: #24333f;
+        --fg: #e6eff5;
+        --muted: #8fa3b3;
+        --accent: #39b6f1;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 36px 20px 64px;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+      line-height: 1.7;
+      word-break: keep-all;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1.5px solid var(--line);
+      border-radius: 24px;
+      padding: 32px 28px;
+    }
+    h1 { margin: 0 0 6px; font-size: 26px; line-height: 1.3; }
+    .meta { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+    .summary {
+      background: rgba(31, 167, 232, 0.09);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 24px;
+      font-weight: 600;
+    }
+    h2 { font-size: 18px; margin: 26px 0 8px; }
+    p, ul { margin: 0 0 12px; color: var(--muted); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    li b { color: var(--fg); }
+    hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
+    code { background: var(--bg); padding: 2px 6px; border-radius: 6px; font-size: 0.92em; color: var(--fg); }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>멜토 (Melto) 개인정보처리방침</h1>
+    <p class="meta">시행일: 2026년 11월 25일 · 앱 패키지 ID: <code>app.melto</code></p>
+
+    <div class="summary">
+      멜토(Melto)는 사용자의 어떠한 개인정보나 앱 사용 기록도 외부 서버로 수집·전송·저장·공유하지 않습니다. 앱에는 인터넷 통신 권한(<code>android.permission.INTERNET</code>) 자체가 포함되어 있지 않으며, 모든 처리는 오직 사용자의 기기 내부에서만 이루어집니다.
+    </div>
+
+    <h2>1. 수집하는 개인정보 항목</h2>
+    <p>멜토는 회원가입 절차가 없으며 이름, 이메일 주소, 전화번호, 기기 고유 식별자, 광고 식별자(ADID), 위치 정보, 결제 정보 등 어떠한 개인정보도 외부 서버로 수집하거나 전송하지 않습니다. 제3자 분석 도구(Analytics)나 광고 SDK도 포함하지 않습니다.</p>
+
+    <h2>2. 기기 내 접근 권한 및 처리 목적</h2>
+    <p>숏폼·영상 시청 시간 관리 기능을 제공하기 위해 사용자가 직접 허용한 경우에 한하여 기기 내부에서만 아래 시스템 정보를 처리합니다.</p>
+    <ul>
+      <li><b>사용 정보 접근 권한 (<code>PACKAGE_USAGE_STATS</code>)</b>: 사용자가 감지를 켠 앱이 화면 맨 앞(포그라운드)에 표시된 시간(초)을 계산하기 위해 기기 내 앱 전환 시각 기록만 확인합니다. 앱 화면에 표시되는 영상·글·입력 내용 등 화면 내부 정보는 절대 읽거나 접근하지 않습니다.</li>
+      <li><b>다른 앱 위에 표시 권한 (<code>SYSTEM_ALERT_WINDOW</code>)</b>: 사용자가 선택한 앱을 시청하는 동안 남은 세션 시간 카운터와 시간 종료 안내 시트를 화면 위에 표시하기 위해 사용합니다.</li>
+      <li><b>설치된 실행 가능 앱 목록 조회 (<code>ACTION_MAIN / CATEGORY_LAUNCHER</code>)</b>: 사용자가 ‘감지할 앱 추가’에서 본인의 기기에 설치된 앱을 직접 선택할 수 있도록 앱 이름과 아이콘을 화면에 표시하는 용도로만 기기 내에서 참조합니다.</li>
+      <li><b>포그라운드 서비스 및 부팅 완료 수신 (<code>FOREGROUND_SERVICE_SPECIAL_USE</code>, <code>RECEIVE_BOOT_COMPLETED</code>)</b>: 사용자가 시청 시간 감지를 켜 둔 동안 시스템에 의해 타이머가 중단되지 않고 재부팅 후에도 설정이 유지되도록 작동합니다.</li>
+      <li><b>알림 권한 (<code>POST_NOTIFICATIONS</code>, 선택)</b>: 현재 감지 상태 및 이번 시청 세션의 남은 시간을 알림창에 표시하기 위해 사용합니다.</li>
+    </ul>
+
+    <h2>3. 데이터의 보관, 기기 변경 백업 및 파기 방법</h2>
+    <p>1회 시청 목표 시간, 감지 대상 앱 설정, 최근 일별 시청 시간 기록은 오직 사용자의 스마트폰 내부 저장소(앱 전용 영역)에만 저장되며 자동 클라우드 백업(<code>allowBackup="false"</code>)을 통해서도 외부로 반출되지 않습니다.</p>
+    <p>사용자가 ‘설정 → 정보 → 기기 변경 백업(백업 / 복원)’ 기능을 직접 실행하는 경우에만, 시청 기록 요약 파일(<code>.json</code>)이 사용자가 시스템 탐색기에서 직접 지정한 기기 내 폴더에 저장되거나 해당 파일로부터 복원되며, 이 과정에서도 외부 서버 전송은 일체 발생하지 않습니다.</p>
+    <p>사용자는 언제든지 아래 방법으로 기기에 저장된 모든 기록을 즉시 영구 삭제할 수 있습니다.</p>
+    <ul>
+      <li>스마트폰 <b>설정 → 애플리케이션 → 멜토(Melto) → 저장공간 → 데이터 삭제</b> 실행</li>
+      <li><b>멜토(Melto) 앱 삭제(설치 제거)</b> 시 운영체제가 모든 앱 내부 데이터를 즉시 자동 파기</li>
+    </ul>
+
+    <h2>4. 인앱 결제 및 구매 복원 (멜토 플러스)</h2>
+    <p>멜토는 기본 3개 앱까지 무료로 시청 시간 감지를 제공하며, 선택 유료 기능(<b>멜토 플러스 · 1회 평생 소장</b>, 상품 ID: <code>melto_plus_lifetime</code> — 4개 이상 감지 앱 추가, 집중 잠금, 30일 리포트, 기기 변경 백업 등) 결제는 전적으로 Google Play 또는 Apple App Store의 공식 결제 시스템을 통해서만 처리됩니다. 멜토는 사용자의 신용카드 번호, 결제 수단, 계정 비밀번호 등 어떠한 결제·계정 정보도 직접 수집하거나 저장하지 않으며, 스토어 앱이 기기 내에서 전달하는 ‘구매 완료 여부’ 상태만 확인합니다. 앱을 삭제 후 재설치하거나 기기를 변경하더라도 같은 Google 계정 또는 Apple ID로 로그인되어 있으면 자동으로 구매가 복원됩니다.</p>
+
+    <h2>5. 아동의 개인정보 보호</h2>
+    <p>멜토는 아동을 포함한 모든 이용자로부터 어떠한 개인정보도 수집하지 않습니다.</p>
+
+    <h2>6. 개인정보처리방침 변경 및 문의처</h2>
+    <p>법령이나 앱 기능 변경으로 본 방침이 수정될 경우 본 웹페이지 및 앱 내 ‘설정 → 정보 → 개인정보처리방침’을 통해 안내합니다.</p>
+    <p>문의 이메일: <a href="mailto:melto.tiansa@gmail.com">melto.tiansa@gmail.com</a></p>
+
+    <hr>
+
+    <h1>Privacy Policy (English Summary)</h1>
+    <p class="meta">Effective Date: November 25, 2026 · Package: <code>app.melto</code></p>
+    <p><b>Melto</b> does not collect, transmit, store, or share any personal data or app usage data on external servers. The app does not even request the <code>android.permission.INTERNET</code> permission and contains zero third-party analytics or advertising SDKs.</p>
+    <ul>
+      <li><b>Usage Access (<code>PACKAGE_USAGE_STATS</code>) / Apple Screen Time</b>: Used strictly locally on your device to measure foreground time spent in apps you explicitly chose to limit. Melto never reads screen content or keystrokes.</li>
+      <li><b>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>)</b>: Used solely to show your remaining session timer and break reminder overlay while using selected apps.</li>
+      <li><b>Launcher App List</b>: Used locally on-device so you can pick installed apps to monitor in Settings.</li>
+      <li><b>In-App Purchases (Melto Plus)</b>: Optional one-time lifetime purchase (<code>melto_plus_lifetime</code>) is processed exclusively by Google Play Billing or Apple StoreKit. Melto never accesses your payment details and automatically restores entitlement through your store account without requiring any Melto account.</li>
+      <li><b>Local Device Backup &amp; Deletion</b>: All preferences and daily session summaries remain exclusively in your device's private local storage (optional manual JSON export/import saves only to a folder you explicitly pick on your device) and are permanently erased immediately when you clear app storage or uninstall Melto.</li>
+      <li><b>Contact</b>: <a href="mailto:melto.tiansa@gmail.com">melto.tiansa@gmail.com</a></li>
+    </ul>
+  </main>
+</body>
+</html>
