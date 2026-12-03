@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>멜토 (Melto) 계정 삭제 · Account Deletion</title>
+  <style>
+    :root {
+      --bg: #f6fafc;
+      --surface: #ffffff;
+      --line: #e1eaf0;
+      --fg: #17232e;
+      --muted: #556877;
+      --accent: #1fa7e8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e1820;
+        --surface: #16222c;
+        --line: #24333f;
+        --fg: #e6eff5;
+        --muted: #8fa3b3;
+        --accent: #39b6f1;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 36px 20px 64px;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+      line-height: 1.7;
+      word-break: keep-all;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1.5px solid var(--line);
+      border-radius: 24px;
+      padding: 32px 28px;
+    }
+    h1 { margin: 0 0 6px; font-size: 26px; line-height: 1.3; }
+    .meta { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+    .summary {
+      background: rgba(31, 167, 232, 0.09);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 24px;
+      font-weight: 600;
+    }
+    h2 { font-size: 18px; margin: 26px 0 8px; }
+    p, ul { margin: 0 0 12px; color: var(--muted); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    li b { color: var(--fg); }
+    hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
+    code { background: var(--bg); padding: 2px 6px; border-radius: 6px; font-size: 0.92em; color: var(--fg); }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>멜토 (Melto) 계정 삭제 안내</h1>
+    <p class="meta">앱 이름: 멜토 (Melto) · 앱 패키지 ID: <code>app.melto</code></p>
+
+    <div class="summary">
+      멜토의 로그인은 선택 기능이에요. 로그인한 적이 없다면 서버에 저장된 정보가 없으므로 삭제할 계정도 없습니다.
+    </div>
+
+    <h2>1. 앱에서 바로 삭제하기 (즉시 처리)</h2>
+    <ol>
+      <li>멜토 앱을 엽니다.</li>
+      <li><b>설정 → 계정 · 기록 백업 → 계정 삭제</b>를 누릅니다.</li>
+      <li><b>영구 삭제</b>를 누르면 즉시 처리됩니다.</li>
+    </ol>
+
+    <h2>2. 앱을 쓸 수 없을 때 이메일로 요청하기</h2>
+    <p><a href="mailto:melto.tiansa@gmail.com?subject=%EB%A9%9C%ED%86%A0%20%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">melto.tiansa@gmail.com</a> 으로 아래 내용을 보내 주세요. 본인 확인 후 영업일 기준 7일 이내에 삭제하고 결과를 회신합니다.</p>
+    <ul>
+      <li>제목: 멜토 계정 삭제 요청</li>
+      <li>로그인에 사용한 서비스 (카카오 / Google / Apple)</li>
+      <li>해당 계정의 이메일 주소</li>
+    </ul>
+
+    <h2>3. 삭제되는 정보와 남는 정보</h2>
+    <ul>
+      <li><b>즉시 영구 삭제</b>: 로그인 정보(회원 식별자, 이메일 주소, 로그인 서비스 종류), 서버에 저장된 기록 백업 전체</li>
+      <li><b>별도 보관 없음</b>: 삭제 후 서버에 남겨 두는 정보는 없습니다.</li>
+      <li><b>기기에 남는 정보</b>: 휴대폰 안에 저장된 기록은 계정 삭제와 무관하게 남습니다. 지우려면 앱을 삭제하거나 <b>설정 → 애플리케이션 → 멜토 → 저장공간 → 데이터 삭제</b>를 실행하세요.</li>
+      <li><b>멜토 플러스 구매</b>: 구매 내역은 Google Play / App Store 계정에 묶여 있어 계정 삭제와 관계없이 유지되며, 언제든 구매 복원할 수 있습니다.</li>
+    </ul>
+
+    <hr>
+
+    <h1>Melto Account Deletion</h1>
+    <p class="meta">App: Melto · Package: <code>app.melto</code></p>
+    <p>Signing in to Melto is optional. If you never signed in, no data is stored on our server and there is no account to delete.</p>
+    <ol>
+      <li><b>In the app (instant)</b>: Open Melto → <b>Settings → Account · Backup → Delete account</b> → <b>Delete permanently</b>.</li>
+      <li><b>By email</b>: If you cannot use the app, email <a href="mailto:melto.tiansa@gmail.com?subject=Melto%20account%20deletion%20request">melto.tiansa@gmail.com</a> with the sign-in provider (Kakao / Google / Apple) and the account email. We delete the account within 7 business days after verification and reply with the result.</li>
+    </ol>
+    <ul>
+      <li><b>Deleted permanently</b>: sign-in information (user ID, email address, provider) and the entire server backup. Nothing is retained afterwards.</li>
+      <li><b>Kept</b>: history stored on your phone (remove it by uninstalling or clearing app storage) and your Melto Plus purchase, which belongs to your Google Play / App Store account.</li>
+    </ul>
+  </main>
+</body>
+</html>

@@ -65,14 +65,21 @@
 <body>
   <main>
     <h1>멜토 (Melto) 개인정보처리방침</h1>
-    <p class="meta">시행일: 2026년 11월 30일 · 앱 패키지 ID: <code>app.melto</code></p>
+    <p class="meta">시행일: 2026년 12월 3일 (선택 로그인·기록 백업 기능 추가로 개정) · 앱 패키지 ID: <code>app.melto</code></p>
 
     <div class="summary">
-      멜토(Melto)는 사용자의 어떠한 개인정보나 앱 사용 기록도 외부 서버로 수집·전송·저장·공유하지 않습니다. 앱에는 인터넷 통신 권한(<code>android.permission.INTERNET</code>) 자체가 포함되어 있지 않으며, 모든 시간 측정과 통계 처리는 오직 사용자의 기기 내부에서만 이루어집니다.
+      멜토(Melto)의 모든 시간 측정과 통계 처리는 사용자의 기기 내부에서만 이루어집니다. <b>로그인은 선택 사항</b>이며, 로그인하지 않으면 어떠한 개인정보나 앱 사용 기록도 외부 서버로 전송되지 않습니다. 사용자가 카카오·Google·Apple 계정으로 로그인한 경우에만, 기기 변경 시 기록을 이어 쓰기 위한 <b>로그인 정보와 기록 백업</b>이 서버에 저장됩니다. 앱은 이 로그인·백업 기능을 위해서만 인터넷 권한(<code>android.permission.INTERNET</code>)을 사용하며, 제3자 분석 도구나 광고 SDK는 포함하지 않습니다.
     </div>
 
     <h2>1. 수집하는 개인정보 항목</h2>
-    <p>멜토는 회원가입 절차가 없으며 이름, 이메일 주소, 전화번호, 기기 고유 식별자, 광고 식별자(ADID), 위치 정보, 결제 정보 등 어떠한 개인정보도 외부 서버로 수집하거나 전송하지 않습니다. 제3자 분석 도구(Analytics)나 광고 SDK도 포함하지 않습니다.</p>
+    <p><b>로그인하지 않는 경우</b>: 멜토는 이름, 이메일 주소, 전화번호, 기기 고유 식별자, 광고 식별자(ADID), 위치 정보, 결제 정보 등 어떠한 개인정보도 외부 서버로 수집하거나 전송하지 않습니다.</p>
+    <p><b>선택 로그인(카카오·Google·Apple)을 이용하는 경우</b>에 한하여 아래 항목을 수집합니다.</p>
+    <ul>
+      <li><b>로그인 정보</b>: 로그인 서비스가 제공하는 회원 식별자, 이메일 주소(제공에 동의한 경우), 로그인 서비스 종류, 가입·최근 로그인 일시</li>
+      <li><b>기록 백업</b>: 사용자가 백업한 앱 기록과 설정 — 1회 시청 목표 시간, 멈춘 뒤 할 일 메모, 일별 시청 시간·세션 기록, 연속 기록·빙하 단계, 감지 대상 앱 설정, 잠금 설정</li>
+    </ul>
+    <p>수집 목적: 회원 식별, 기기 변경·재설치 시 기록 복원. 그 밖의 목적(광고, 분석, 제3자 제공)으로는 이용하지 않습니다. 제3자 분석 도구(Analytics)나 광고 SDK는 포함하지 않습니다.</p>
+    <p>로그인 기능은 <b>만 14세 이상</b>만 이용할 수 있습니다.</p>
 
     <h2>2. 기기 내 접근 권한 및 처리 목적</h2>
     <p>숏폼·영상 시청 시간 관리 기능을 제공하기 위해 사용자가 직접 허용한 경우에 한하여 기기 내부에서만 아래 시스템 정보를 처리합니다.</p>
@@ -86,73 +93,95 @@
     </ul>
 
     <h2>3. 데이터의 보관 및 파기 방법</h2>
-    <p>1회 시청 목표 시간, 멈춘 뒤 할 일 메모, 감지 대상 앱 설정, 최근 일별 시청 시간 기록은 오직 사용자의 스마트폰 내부 저장소(앱 전용 영역)에만 저장되며 자동 클라우드 백업(<code>allowBackup="false"</code>)을 통해서도 외부로 반출되지 않습니다.</p>
+    <p>1회 시청 목표 시간, 멈춘 뒤 할 일 메모, 감지 대상 앱 설정, 최근 일별 시청 시간 기록은 기본적으로 사용자의 스마트폰 내부 저장소(앱 전용 영역)에만 저장되며, 운영체제의 자동 클라우드 백업(<code>allowBackup="false"</code>)으로도 외부로 반출되지 않습니다.</p>
+    <p><b>로그인 사용자의 로그인 정보와 기록 백업</b>은 회원 탈퇴(계정 삭제) 시까지 보관하며, 계정 삭제 즉시 서버에서 영구 삭제됩니다. 서버 백업은 사용자당 가장 최근 1개만 보관합니다.</p>
+    <p>계정 삭제 방법:</p>
+    <ul>
+      <li>앱 <b>설정 → 계정 · 기록 백업 → 계정 삭제</b> (즉시 처리)</li>
+      <li>앱을 사용할 수 없는 경우 <a href="account-deletion.html">계정 삭제 요청 안내</a>에 따라 이메일로 요청</li>
+    </ul>
     <p>사용자는 언제든지 아래 방법으로 기기에 저장된 모든 기록을 즉시 영구 삭제할 수 있습니다.</p>
     <ul>
       <li>스마트폰 <b>설정 → 애플리케이션 → 멜토(Melto) → 저장공간 → 데이터 삭제</b> 실행</li>
       <li><b>멜토(Melto) 앱 삭제(설치 제거)</b> 시 운영체제가 모든 앱 내부 데이터를 즉시 자동 파기</li>
     </ul>
 
-    <h2>4. 인앱 결제 및 구매 복원 (멜토 플러스)</h2>
-    <p>멜토 베이직(무료)은 원하는 앱 2개까지의 시청 시간 예약·감지를 무료로 제공하며, 선택 유료 기능(<b>멜토 플러스 · 1회 평생 소장</b>, 상품 ID: <code>melto_plus_lifetime</code> — 3개 이상 감지 앱 무제한 추가, 집중 시간대 알람·잠금, 하루·심야 잠금, 30일 리포트 등) 결제는 전적으로 기기 내 Google Play 스토어 또는 Apple App Store의 공식 결제 시스템을 통해서만 처리됩니다. 멜토 앱 자체는 네트워크 권한 없이 스토어 앱이 기기 내에서 전달하는 ‘구매 완료 여부’ 상태만 확인하며, 신용카드 번호·결제 수단·계정 비밀번호 등 어떠한 결제·계정 정보도 직접 수집하거나 저장하지 않습니다. 앱을 삭제 후 재설치하거나 기기를 변경하더라도 같은 Google 계정 또는 Apple ID로 로그인되어 있으면 자동으로 구매가 복원됩니다.</p>
+    <h2>4. 개인정보 처리 위탁 및 국외 이전 (로그인 사용자에 한함)</h2>
+    <p>로그인 정보와 기록 백업의 저장을 위해 아래와 같이 처리를 위탁합니다.</p>
+    <ul>
+      <li><b>수탁자</b>: Supabase, Inc. (데이터베이스·인증 서버 운영)</li>
+      <li><b>이전 국가 및 서버 위치</b>: 대한민국 서울 (Supabase 서버 지역 ap-northeast-2, AWS 서울 리전)</li>
+      <li><b>이전 일시 및 방법</b>: 사용자가 로그인하거나 백업할 때 암호화된 네트워크(HTTPS)로 전송</li>
+      <li><b>이전 항목</b>: 1번의 로그인 정보 및 기록 백업</li>
+      <li><b>보유 기간</b>: 계정 삭제 시까지</li>
+    </ul>
+    <p>로그인 과정에서 사용자가 선택한 로그인 서비스(카카오, Google, Apple)가 해당 서비스의 개인정보처리방침에 따라 로그인 인증을 처리합니다.</p>
 
-    <h2>5. 아동의 개인정보 보호</h2>
-    <p>멜토는 아동을 포함한 모든 이용자로부터 어떠한 개인정보도 수집하지 않습니다.</p>
+    <h2>5. 인앱 결제 및 구매 복원 (멜토 플러스)</h2>
+    <p>멜토 베이직(무료)은 원하는 앱 2개까지의 시청 시간 예약·감지를 무료로 제공하며, 선택 유료 기능(<b>멜토 플러스 · 1회 평생 소장</b>, 상품 ID: <code>melto_plus_lifetime</code> — 3개 이상 감지 앱 무제한 추가, 집중 시간대 알람·잠금, 하루·심야 잠금, 30일 리포트 등) 결제는 전적으로 기기 내 Google Play 스토어 또는 Apple App Store의 공식 결제 시스템을 통해서만 처리됩니다. 멜토 앱은 스토어 앱이 기기 내에서 전달하는 ‘구매 완료 여부’ 상태만 확인하며, 신용카드 번호·결제 수단·계정 비밀번호 등 어떠한 결제·계정 정보도 직접 수집하거나 저장하지 않습니다. 앱을 삭제 후 재설치하거나 기기를 변경하더라도 같은 Google 계정 또는 Apple ID로 로그인되어 있으면 자동으로 구매가 복원됩니다. 구매 복원에는 멜토 로그인이 필요하지 않습니다.</p>
 
-    <h2>6. 개인정보처리방침 변경 및 문의처</h2>
+    <h2>6. 아동의 개인정보 보호</h2>
+    <p>로그인하지 않은 이용자로부터는 어떠한 개인정보도 수집하지 않습니다. 로그인 기능은 만 14세 이상만 이용할 수 있으며, 만 14세 미만 아동의 개인정보를 알면서 수집하지 않습니다. 만 14세 미만 아동의 정보가 수집된 사실을 알게 되면 즉시 삭제합니다.</p>
+
+    <h2>7. 개인정보처리방침 변경 및 문의처</h2>
     <p>법령이나 앱 기능 변경으로 본 방침이 수정될 경우 본 웹페이지 및 앱 내 ‘설정 → 정보 → 개인정보처리방침’을 통해 안내합니다.</p>
     <p>문의 이메일: <a href="mailto:melto.tiansa@gmail.com">melto.tiansa@gmail.com</a></p>
 
     <hr>
 
     <h1>Privacy Policy (English Summary)</h1>
-    <p class="meta">Effective Date: November 30, 2026 · Package: <code>app.melto</code></p>
-    <p><b>Melto</b> does not collect, transmit, store, or share any personal data or app usage data on external servers. The app does not include the <code>android.permission.INTERNET</code> permission and contains zero third-party analytics or advertising SDKs.</p>
+    <p class="meta">Effective Date: December 3, 2026 (revised for optional sign-in &amp; backup) · Package: <code>app.melto</code></p>
+    <p><b>Melto</b> measures and analyzes your viewing time entirely on your device. <b>Signing in is optional.</b> If you do not sign in, no personal data or usage data is sent to any server. Only if you sign in with Kakao, Google, or Apple do we store your sign-in information and your history backup so you can continue on a new phone. The <code>android.permission.INTERNET</code> permission is used only for this sign-in and backup. Melto contains no third-party analytics or advertising SDKs.</p>
     <ul>
       <li><b>Usage Access (<code>PACKAGE_USAGE_STATS</code>) / Apple Screen Time</b>: Used strictly locally on your device to measure foreground time spent in apps you explicitly chose to limit. Melto never reads screen content or keystrokes.</li>
       <li><b>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>)</b>: Used solely to show your remaining session timer and break reminder overlay while using selected apps.</li>
       <li><b>Launcher App List</b>: Used locally on-device so you can pick installed apps to monitor in Settings.</li>
       <li><b>In-App Purchases (Melto Plus)</b>: Optional one-time lifetime purchase (<code>melto_plus_lifetime</code>) is processed exclusively via local IPC with Google Play Billing (<code>com.android.vending.BILLING</code>) or Apple StoreKit. Melto never accesses your payment details and automatically restores entitlement through your store account without requiring any Melto account.</li>
-      <li><b>Local Storage &amp; Deletion</b>: All preferences, off-screen reminders, and daily session summaries remain exclusively in your device's private local storage and are permanently erased immediately when you clear app storage or uninstall Melto.</li>
+      <li><b>Optional Sign-in &amp; Backup</b>: If you sign in, we collect your sign-in ID, email address (if you agree to share it), sign-in provider, and the app history and settings you back up. They are stored with our processor Supabase, Inc. on servers in Seoul, South Korea, over encrypted connections, used only to identify you and restore your history, and kept until you delete your account. Sign-in is available only to users aged 14 or older.</li>
+      <li><b>Account Deletion</b>: Delete your account and server backup instantly in <b>Settings → Account · Backup → Delete account</b>, or request deletion by email (see <a href="account-deletion.html">account deletion</a>).</li>
+      <li><b>Local Storage &amp; Deletion</b>: Without sign-in, all preferences and daily session summaries remain only in your device's private storage and are permanently erased when you clear app storage or uninstall Melto.</li>
       <li><b>Contact</b>: <a href="mailto:melto.tiansa@gmail.com">melto.tiansa@gmail.com</a></li>
     </ul>
 
     <hr>
 
     <h1>プライバシーポリシー概要 (日本語)</h1>
-    <p class="meta">施行日: 2026年11月30日 · パッケージID: <code>app.melto</code></p>
-    <p><b>メルト (Melto)</b> は、ユーザーの個人情報やアプリ使用履歴を外部サーバーへ収集・送信・保存・共有することは一切ありません。アプリにはインターネット通信権限（<code>android.permission.INTERNET</code>）すら含まれておらず、すべての計測・統計処理はお使いの端末内のみで完結します。</p>
+    <p class="meta">施行日: 2026年12月3日（任意ログイン・バックアップ機能追加に伴い改定） · パッケージID: <code>app.melto</code></p>
+    <p><b>メルト (Melto)</b> の計測・統計処理はすべて端末内で行われます。<b>ログインは任意</b>で、ログインしない場合は個人情報や使用履歴を外部サーバーへ送信しません。カカオ・Google・Appleでログインした場合に限り、機種変更時に記録を引き継ぐための<b>ログイン情報と記録のバックアップ</b>をサーバー（委託先: Supabase, Inc.）に保存します。インターネット権限（<code>android.permission.INTERNET</code>）はこのログイン・バックアップにのみ使用します。</p>
     <ul>
       <li><b>使用状況へのアクセス / スクリーンタイム</b>: ご自身で選択したアプリの前面表示時間（秒）を端末内で計測するためにのみ使用します。動画や文字など画面の内容を読み取ることは一切ありません。</li>
       <li><b>他のアプリの上に表示</b>: 選択したアプリの視聴中に残り時間カウンターと休憩シートを表示するためにのみ使用します。</li>
       <li><b>アプリ内購入（Melto Plus）</b>: 買い切りプラン（<code>melto_plus_lifetime</code>）の決済は端末内の Google Play ストア（<code>com.android.vending.BILLING</code>）または Apple App Store の公式システムのみで行われ、カード情報等は一切取得しません。同じストアアカウントで購入を自動復元できます。</li>
-      <li><b>端末内保存と削除</b>: すべての記録は端末内にのみ保存され、アプリの削除またはデータ消去により即座に完全削除されます。</li>
+      <li><b>任意ログインとアカウント削除</b>: ログイン時はログインID・メールアドレス（同意した場合）・バックアップした記録と設定を保存し、アカウント削除まで保管します。<b>設定 → アカウント · バックアップ → アカウント削除</b>で即時に完全削除できます。ログインは14歳以上のみ利用できます。</li>
+      <li><b>端末内保存と削除</b>: ログインしない場合、すべての記録は端末内にのみ保存され、アプリの削除またはデータ消去により即座に完全削除されます。</li>
       <li><b>お問い合わせ</b>: <a href="mailto:melto.tiansa@gmail.com">melto.tiansa@gmail.com</a></li>
     </ul>
 
     <hr>
 
     <h1>隱私權政策摘要 (繁體中文)</h1>
-    <p class="meta">生效日期: 2026年11月30日 · 套件 ID: <code>app.melto</code></p>
-    <p><b>Melto</b> 絕不會將任何個人資料或應用程式使用紀錄收集、傳送、儲存或分享至外部伺服器。本應用程式不包含網路連線權限（<code>android.permission.INTERNET</code>），所有運算與儲存 100% 僅在您的手機本機內完成。</p>
+    <p class="meta">生效日期: 2026年12月3日（因新增選擇性登入與備份功能而修訂） · 套件 ID: <code>app.melto</code></p>
+    <p><b>Melto</b> 的計時與統計皆在您的手機本機完成。<b>登入為選擇性功能</b>，未登入時不會將任何個人資料或使用紀錄傳送至伺服器。僅在您以 Kakao、Google 或 Apple 登入時，為了換機後延續紀錄，我們會將<b>登入資訊與紀錄備份</b>儲存於伺服器（受託者: Supabase, Inc.）。網路權限（<code>android.permission.INTERNET</code>）僅用於此登入與備份。</p>
     <ul>
       <li><b>使用情況存取 / 螢幕使用時間</b>: 僅在本機計算您自選應用程式的前景使用秒數，絕不讀取畫面內容或輸入文字。</li>
       <li><b>顯示在其他應用程式上層</b>: 僅用於在觀看所選影片應用時顯示剩餘時間小浮窗與休息提醒。</li>
       <li><b>應用程式內購買（Melto Plus）</b>: 買斷制方案（<code>melto_plus_lifetime</code>）完全透過本機 Google Play 商店（<code>com.android.vending.BILLING</code>）或 Apple App Store 官方系統處理，我們不會接觸任何付款資訊，更換手機時透過相同商店帳號即可自動恢復購買。</li>
-      <li><b>本機儲存與資料刪除</b>: 所有設定與統計僅保存在手機本機，清除應用程式資料或解除安裝後即刻永久刪除。</li>
+      <li><b>選擇性登入與帳戶刪除</b>: 登入時會保存登入 ID、電子郵件（如您同意提供）以及您備份的紀錄與設定，保存至刪除帳戶為止。可在<b>設定 → 帳戶 · 紀錄備份 → 刪除帳戶</b>立即永久刪除。登入功能僅限 14 歲以上使用。</li>
+      <li><b>本機儲存與資料刪除</b>: 未登入時，所有設定與統計僅保存在手機本機，清除應用程式資料或解除安裝後即刻永久刪除。</li>
       <li><b>聯絡信箱</b>: <a href="mailto:melto.tiansa@gmail.com">melto.tiansa@gmail.com</a></li>
     </ul>
 
     <hr>
 
     <h1>隐私政策摘要 (简体中文)</h1>
-    <p class="meta">生效日期: 2026年11月30日 · 包名: <code>app.melto</code></p>
-    <p><b>Melto</b> 绝不会将任何个人数据或应用使用记录收集、传输、存储或分享至外部服务器。本应用不包含联网权限（<code>android.permission.INTERNET</code>），所有计时与统计处理 100% 仅在您的手机本地完成。</p>
+    <p class="meta">生效日期: 2026年12月3日（因新增可选登录与备份功能而修订） · 包名: <code>app.melto</code></p>
+    <p><b>Melto</b> 的计时与统计全部在您的手机本地完成。<b>登录为可选功能</b>，不登录时不会向服务器发送任何个人数据或使用记录。仅在您使用 Kakao、Google 或 Apple 登录时，为了换机后延续记录，我们会将<b>登录信息与记录备份</b>保存到服务器（受托方: Supabase, Inc.）。联网权限（<code>android.permission.INTERNET</code>）仅用于此登录与备份。</p>
     <ul>
       <li><b>使用情况访问权限 / 屏幕使用时间</b>: 仅在本地计算您所选应用的前台使用秒数，绝不读取屏幕内容或输入文字。</li>
       <li><b>显示在其他应用上层</b>: 仅用于在观看所选视频应用时显示剩余时间胶囊与休息提醒。</li>
       <li><b>应用内购买（Melto Plus）</b>: 买断制方案（<code>melto_plus_lifetime</code>）完全通过本机 Google Play 商店（<code>com.android.vending.BILLING</code>）或 Apple App Store 官方系统处理，我们不会接触任何支付信息，更换设备时通过相同商店账号即可自动恢复购买。</li>
-      <li><b>本地存储与数据删除</b>: 所有设置与统计仅保存在手机本地，清除应用数据或卸载应用后立即永久删除。</li>
+      <li><b>可选登录与删除账户</b>: 登录时会保存登录 ID、邮箱（如您同意提供）以及您备份的记录与设置，保存至删除账户为止。可在<b>设置 → 账户 · 记录备份 → 删除账户</b>立即永久删除。登录功能仅限 14 岁以上使用。</li>
+      <li><b>本地存储与数据删除</b>: 不登录时，所有设置与统计仅保存在手机本地，清除应用数据或卸载应用后立即永久删除。</li>
       <li><b>联系邮箱</b>: <a href="mailto:melto.tiansa@gmail.com">melto.tiansa@gmail.com</a></li>
     </ul>
   </main>
