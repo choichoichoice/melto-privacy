@@ -10,8 +10,8 @@
       --surface: #ffffff;
       --line: #e1eaf0;
       --fg: #17232e;
-      --muted: #556877;
-      --accent: #1fa7e8;
+      --muted: #546878;
+      --accent: #0f77b3;
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -44,7 +44,7 @@
     h1 { margin: 0 0 6px; font-size: 26px; line-height: 1.3; }
     .meta { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
     .summary {
-      background: rgba(31, 167, 232, 0.09);
+      background: rgba(15, 119, 179, 0.09);
       border-left: 4px solid var(--accent);
       border-radius: 12px;
       padding: 14px 16px;
@@ -60,14 +60,15 @@
     code { background: var(--bg); padding: 2px 6px; border-radius: 6px; font-size: 0.92em; color: var(--fg); }
     a { color: var(--accent); text-decoration: none; font-weight: 600; }
     a:hover { text-decoration: underline; }
-    section[lang="ja"], section[lang="zh-Hant"], section[lang="zh-Hans"] { word-break: normal; line-break: strict; }
+    section[lang="en"] { word-break: normal; overflow-wrap: break-word; }
+    section[lang="ja"], section[lang="zh-Hant"], section[lang="zh-Hans"] { word-break: normal; line-break: strict; overflow-wrap: break-word; }
   </style>
 </head>
 <body>
   <main>
     <section lang="ko">
       <h1>멜토 (Melto) 개인정보처리방침 (iOS)</h1>
-      <p class="meta">시행일: 2026년 12월 22일 · 번들 ID: <code>app.melto</code></p>
+      <p class="meta">시행일: 2026년 12월 24일 · 번들 ID: <code>app.melto</code></p>
 
       <div class="summary">
         멜토(Melto)의 모든 타이머 시간 측정, 오늘 아이폰 전체 앱별 사용 시간 표시, 잠금 제어를 포함한 통계 처리는 사용자의 아이폰 내부에서만 이루어집니다. <b>로그인은 선택 사항</b>이며, 로그인하지 않으면 어떠한 개인정보나 앱 사용 기록도 외부 서버로 전송되지 않습니다. 사용자가 Apple·카카오·Google 계정으로 선택 로그인한 경우에만 기기 변경 시 기록을 이어 쓰기 위한 <b>로그인 정보와 멜토 기록 백업</b>이 서버에 저장되며, 제3자 분석 도구나 광고 추적 SDK는 일절 포함하지 않습니다.
@@ -78,22 +79,22 @@
       <p><b>선택 로그인(Apple · 카카오 · Google)을 이용하는 경우</b>에 한하여 아래 항목을 수집합니다.</p>
       <ul>
         <li><b>로그인 정보</b>: 로그인 서비스가 제공하는 회원 식별자, 이메일 주소(제공에 동의한 경우; Apple 비공개 릴레이 주소 포함), 로그인 서비스 종류, 가입·최근 로그인 일시</li>
-        <li><b>기록 백업</b>: 사용자가 백업한 멜토 앱 기록과 설정 — 1회 시청 목표 시간, 일별 시청 시간·세션 기록, 연속 기록·하루 달성 상태·스스로 멈춘 횟수, 감지·즉시 잠금 설정 및 잠금 시간표 설정 (<b>아이폰 전체 설치 앱 목록이나 스크린타임 전체 앱별 사용 시간 원본 기록은 백업에 포함해 서버로 전송하지 않습니다</b>)</li>
+        <li><b>기록 백업</b>: 사용자가 백업한 멜토 앱 기록과 설정 — 1회 시청 시간, 일별 시청 시간·세션 기록, 연속 기록·하루 달성 상태·스스로 멈춘 횟수, 감지·즉시 잠금 설정 및 LOCK 시간표 설정 (<b>아이폰 전체 설치 앱 목록이나 스크린타임 전체 앱별 사용 시간 원본 기록은 백업에 포함해 서버로 전송하지 않습니다</b>)</li>
       </ul>
       <p>수집 목적: 회원 식별 및 기기 변경·재설치 시 멜토 기록 복원. 그 밖의 목적(광고, 행동 분석, 제3자 판매·제공)으로는 절대 이용하지 않습니다.</p>
       <p>로그인 기능은 <b>만 14세 이상</b>만 이용할 수 있습니다.</p>
 
       <h2>2. iOS 기기 내 접근 권한 및 처리 목적</h2>
-      <p>시청 시간 예약·즉시 잠금 및 오늘 앱별 사용 시간 확인 기능을 제공하기 위해 사용자가 직접 허용한 경우에 한하여 아이폰 내부에서만 아래 시스템 권한을 처리합니다.</p>
+      <p>1회 시청 시간 예약·원탭 즉시 잠금·LOCK 시간표 및 오늘 앱별 사용 시간 확인 기능을 제공하기 위해 사용자가 직접 허용한 경우에 한하여 아이폰 내부에서만 아래 시스템 권한을 처리합니다.</p>
       <ul>
         <li><b>Apple 스크린타임 (<code>FamilyControls</code> / <code>DeviceActivity</code> / <code>DeviceActivityReport</code>)</b>: 사용자가 직접 선택한 앱의 세션 시간 측정과 ‘기록’ 탭의 오늘 아이폰 전체 앱별 사용 시간 리포트 표시를 위해 <b>기기 로컬에서만</b> 처리합니다. 화면 속 영상·글·메시지 내용은 절대 읽지 않으며, 전체 앱별 사용 현황을 외부 서버로 전송하지 않습니다.</li>
-        <li><b>잠금 실드 표시 (<code>ManagedSettings</code>)</b>: 예약 시간이 끝났거나 원탭 즉시 잠금·시간표 잠금이 켜진 시간대에 선택한 앱 아이콘을 흐리게 잠그고 멈춤·잠금 안내 화면을 표시하기 위해 사용합니다.</li>
+        <li><b>잠금 화면 표시 (<code>ManagedSettings</code>)</b>: 예약 시간이 끝났거나 원탭 즉시 잠금·LOCK 시간표가 작동 중인 시간대에 선택한 앱 아이콘을 흐리게 잠그고 멈춤·잠금 안내 화면을 표시하기 위해 사용합니다.</li>
         <li><b>알림 권한 (선택)</b>: 예약 타이머 진행 및 종료 시점을 알림으로 안내하기 위해 사용합니다.</li>
-        <li><b>App Store 인앱 구독 연동 (Apple StoreKit 2)</b>: 선택 유료 정기 구독(멜토 플러스) 결제 및 구독 복원 시 기기 내 App Store와 구독 활성 여부만 확인합니다.</li>
+        <li><b>App Store 인앱 구독 연동 (Apple StoreKit 2)</b>: 선택 유료 정기 구독(멜토 플러스: 월 ₩2,900 · 연 ₩19,000, 무료 체험 없음) 결제 및 구독 복원 시 기기 내 App Store와 구독 활성 여부만 확인합니다.</li>
       </ul>
 
       <h2>3. 데이터의 보관 및 파기 방법</h2>
-      <p>예약 시간, 즉시 잠금·시간표 설정, 최근 일별 시청 시간 기록은 기본적으로 아이폰 내부의 앱 전용 저장소(App Group)에만 보관됩니다.</p>
+      <p>예약 시간, 즉시 잠금·LOCK 시간표 설정, 최근 일별 시청 시간 기록은 기본적으로 아이폰 내부의 앱 전용 저장소(App Group)에만 보관됩니다.</p>
       <p><b>로그인 사용자의 로그인 정보와 기록 백업</b>은 계정 삭제 시까지 보관하며, 계정 삭제 즉시 서버 데이터베이스에서 영구 삭제됩니다(Apple 로그인 계정의 경우 Apple 인증 토큰 연동 해제 <code>appleid.apple.com/auth/revoke</code>도 즉시 함께 처리됩니다). 서버 백업은 사용자당 가장 최근 1개만 보관합니다.</p>
       <ul>
         <li>서버 계정·백업 즉시 삭제: 앱 <b>설정 → 계정 · 기록 백업 → 계정 삭제</b> (또는 앱 사용이 어려운 경우 <a href="account-deletion-ios.html">계정 삭제 요청 안내</a> 참고)</li>
@@ -109,7 +110,7 @@
       </ul>
 
       <h2>5. 정기 구독 결제 및 구독 복원 (멜토 플러스)</h2>
-      <p>멜토 베이직(무료)은 최대 2개 앱까지의 1회 시청 타이머·원탭 즉시 잠금과 아이폰 전체 앱별 사용 시간 리포트를 무료로 제공합니다. 선택 유료 정기 구독인 <b>멜토 플러스(Melto Plus)</b>(월간 구독 <code>melto_plus_monthly</code> · 연간 구독 <code>melto_plus_yearly</code>, 무료 체험 없음) 결제는 전적으로 Apple App Store(StoreKit 2) 공식 결제 시스템을 통해서만 이루어집니다. 멜토는 카드 번호나 결제 수단 정보를 일절 수집·보관하지 않으며, 구독 조건과 자동 갱신 해지 방법은 <a href="terms-ios.html">이용약관</a>에서 확인할 수 있습니다.</p>
+      <p>멜토 베이직(무료)은 최대 2개 앱까지의 1회 시청 타이머·원탭 즉시 잠금과 아이폰 전체 앱별 사용 시간 리포트를 무료로 제공합니다. 선택 유료 정기 구독인 <b>멜토 플러스(Melto Plus)</b>(월간 구독 <code>melto_plus_monthly</code> ₩2,900 · 연간 구독 <code>melto_plus_yearly</code> ₩19,000, 무료 체험 없음) 결제는 전적으로 Apple App Store(StoreKit 2) 공식 결제 시스템을 통해서만 이루어집니다. 멜토는 카드 번호나 결제 수단 정보를 일절 수집·보관하지 않으며, 구독 조건과 자동 갱신 해지 방법은 <a href="terms-ios.html">이용약관</a>에서 확인할 수 있습니다.</p>
 
       <h2>6. 아동의 개인정보 보호 및 문의처</h2>
       <p>로그인하지 않은 이용자로부터는 어떠한 개인정보도 수집하지 않습니다. 선택 로그인 기능은 만 14세 이상만 이용할 수 있습니다.</p>
@@ -120,12 +121,12 @@
 
     <section lang="en">
       <h1>Privacy Policy for iOS (English)</h1>
-      <p class="meta">Effective Date: December 22, 2026 · Bundle ID: <code>app.melto</code></p>
-      <p><b>Melto</b> processes all session timers, instant app locks, and today's iPhone app usage rankings strictly on your device. <b>Signing in is optional.</b> Without signing in, zero personal data or usage logs ever leave your iPhone. Only if you choose to sign in with Apple, Kakao, or Google do we store your sign-in identifier and Melto backup with our processor Supabase, Inc. Melto includes zero third-party analytics or advertising SDKs.</p>
+      <p class="meta">Effective Date: December 24, 2026 · Bundle ID: <code>app.melto</code></p>
+      <p><b>Melto</b> processes all session timers, instant app locks, LOCK schedules, and today's iPhone app usage rankings strictly on your device. <b>Signing in is optional.</b> Without signing in, zero personal data or usage logs ever leave your iPhone. Only if you choose to sign in with Apple, Kakao, or Google (available to users aged 14+) do we store your sign-in identifier and Melto backup with our processor Supabase, Inc. Melto includes zero third-party analytics or advertising SDKs.</p>
       <ul>
         <li><b>Apple Screen Time (<code>FamilyControls</code>, <code>DeviceActivity</code>, <code>DeviceActivityReport</code>)</b>: Processed strictly locally on your iPhone to run session timers/locks and display today's per-app screen-time report. Screen contents and full-device app lists are never read or uploaded to any server.</li>
-        <li><b>App Shields (<code>ManagedSettings</code>)</b>: Dims and shields the apps you explicitly select when a session ends or a focus lock is active.</li>
-        <li><b>Melto Plus Auto-Renewable Subscriptions</b>: Monthly (<code>melto_plus_monthly</code>) and annual (<code>melto_plus_yearly</code>) subscriptions are processed exclusively by Apple App Store (StoreKit 2) without exposing payment card details. See <a href="terms-ios.html">Terms of Use</a>.</li>
+        <li><b>App Shields (<code>ManagedSettings</code>)</b>: Dims and shields the apps you explicitly select when a session ends, an instant lock is active, or a scheduled LOCK window is running.</li>
+        <li><b>Melto Plus Auto-Renewable Subscriptions (StoreKit 2)</b>: Monthly (<code>melto_plus_monthly</code>, $2.49/mo) and annual (<code>melto_plus_yearly</code>, $14.99/yr) subscriptions (no free trial; billed in local App Store currency) are processed exclusively by Apple App Store without exposing payment card details. See <a href="terms-ios.html">Terms of Use</a>.</li>
         <li><b>Optional Sign-in &amp; Instant Account Deletion</b>: Stored in Seoul, South Korea (Supabase <code>ap-northeast-2</code>) for users aged 14+. Delete your account and backup instantly in <b>Settings → Account · Backup → Delete account</b> (including live Apple token revocation via <code>appleid.apple.com/auth/revoke</code>) or see <a href="account-deletion-ios.html">Account Deletion</a>.</li>
         <li><b>Contact</b>: <a href="mailto:melto.tiansa@gmail.com">melto.tiansa@gmail.com</a></li>
       </ul>
@@ -135,12 +136,13 @@
 
     <section lang="ja">
       <h1>iOS版 プライバシーポリシー概要 (日本語)</h1>
-      <p class="meta">施行日: 2026年12月22日 · バンドルID: <code>app.melto</code></p>
-      <p><b>メルト (Melto)</b> のタイマー計測、ワンタップロック、iPhone全体の当日アプリ別使用時間レポートはすべてiPhone内でのみ処理されます。<b>ログインは任意</b>で、未ログイン時は個人データや使用履歴を外部サーバーへ一切送信しません。Apple・カカオ・Googleでログインした場合のみ、機種変更用のログイン情報とMelto記録バックアップを委託先 Supabase, Inc.（ソウルリージョン）に保存します。</p>
+      <p class="meta">施行日: 2026年12月24日 · バンドルID: <code>app.melto</code></p>
+      <p><b>メルト (Melto)</b> のタイマー計測、ワンタップ即時ロック、LOCKスケジュール、iPhone全体の当日アプリ別使用時間レポートはすべてiPhone内でのみ処理されます。<b>ログインは任意</b>で、未ログイン時は個人データや使用履歴を外部サーバーへ一切送信しません。Apple・カカオ・Googleでログインした場合（14歳以上対象）のみ、機種変更用のログイン情報とMelto記録バックアップを委託先 Supabase, Inc.（ソウルリージョン）に保存します。第三者の広告SDKや行動解析SDKは一切含みません。</p>
       <ul>
-        <li><b>Apple スクリーンタイム (<code>FamilyControls</code> / <code>DeviceActivityReport</code>)</b>: iPhone内でのみ使用時間を集計し、画面内容の読み取りや全アプリ一覧の外部送信は一切行いません。</li>
-        <li><b>Melto Plus 定期購入（サブスクリプション）</b>: 月額（<code>melto_plus_monthly</code>）・年額（<code>melto_plus_yearly</code>）自動更新プランは Apple App Store（StoreKit 2）公式決済のみで処理され、カード等の決済情報は取得しません。詳細は<a href="terms-ios.html">利用規約</a>をご確認ください。</li>
-        <li><b>アカウント削除</b>: <b>設定 → アカウント · バックアップ → アカウント削除</b>から即時に完全削除（Appleトークン失効処理を含む）できます（14歳以上対象）。お問い合わせ: <a href="mailto:melto.tiansa@gmail.com">melto.tiansa@gmail.com</a></li>
+        <li><b>Apple スクリーンタイム (<code>FamilyControls</code> / <code>DeviceActivity</code> / <code>DeviceActivityReport</code>)</b>: iPhone内でのみ使用時間を集計し、画面内容の読み取りや全アプリ一覧の外部送信は一切行いません。</li>
+        <li><b>シールド制御 (<code>ManagedSettings</code>)</b>: タイマー終了時、即時ロック時、またはLOCKスケジュール作動中に、選択したアプリのアイコンを暗く表示してシールド画面を表示します。</li>
+        <li><b>Melto Plus 定期購入（StoreKit 2）</b>: 月額（<code>melto_plus_monthly</code>、¥350）・年額（<code>melto_plus_yearly</code>、¥2,200）自動更新プラン（無料トライアルなし、現地App Store価格適用）は Apple App Store 公式決済のみで処理され、カード等の決済情報は取得しません。詳細は<a href="terms-ios.html">利用規約</a>をご確認ください。</li>
+        <li><b>アカウント削除</b>: <b>設定 → アカウント · バックアップ → アカウント削除</b>から即時に完全削除（Appleトークン失効処理を含む）できます。お問い合わせ: <a href="mailto:melto.tiansa@gmail.com">melto.tiansa@gmail.com</a></li>
       </ul>
     </section>
 
@@ -148,12 +150,13 @@
 
     <section lang="zh-Hant">
       <h1>iOS 隱私權政策摘要 (繁體中文)</h1>
-      <p class="meta">生效日期: 2026年12月22日 · Bundle ID: <code>app.melto</code></p>
-      <p><b>Melto</b> 的計時、一鍵鎖定與今日 iPhone 各應用程式使用時長排行皆完全在 iPhone 本機處理。<b>登入為選用功能</b>，未登入時不會傳送任何個人資料至伺服器；僅於使用 Apple、Kakao 或 Google 登入時，才會將帳號識別碼與 Melto 備份儲存於 Supabase, Inc.（首爾區域）。</p>
+      <p class="meta">生效日期: 2026年12月24日 · Bundle ID: <code>app.melto</code></p>
+      <p><b>Melto</b> 的單次計時、一鍵即時鎖定、LOCK 時間表與今日 iPhone 各 App 使用時間排行皆完全在 iPhone 本機處理。<b>登入為選用功能</b>，未登入時不會傳送任何個人資料至伺服器；僅於使用 Apple、Kakao 或 Google 登入時（限 14 歲以上），才會將帳號識別碼與 Melto 備份儲存於 Supabase, Inc.（首爾區域）。本 App 不含任何第三方廣告或追蹤 SDK。</p>
       <ul>
-        <li><b>Apple 螢幕使用時間 (<code>FamilyControls</code> / <code>DeviceActivityReport</code>)</b>: 僅在 iPhone 本機計算使用時間，絕不讀取畫面內容或上傳全機應用清單。</li>
-        <li><b>Melto Plus 自動續訂方案</b>: 月繳（<code>melto_plus_monthly</code>）與年繳（<code>melto_plus_yearly</code>）定期訂閱完全由 Apple App Store（StoreKit 2）官方處理，絕不取得付款卡資訊。詳見<a href="terms-ios.html">服務條款</a>。</li>
-        <li><b>刪除帳戶</b>: 可於<b>設定 → 帳戶 · 紀錄備份 → 刪除帳戶</b>立即永久刪除（含撤銷 Apple 授權權杖，限 14 歲以上）。聯絡信箱: <a href="mailto:melto.tiansa@gmail.com">melto.tiansa@gmail.com</a></li>
+        <li><b>Apple 螢幕使用時間 (<code>FamilyControls</code> / <code>DeviceActivity</code> / <code>DeviceActivityReport</code>)</b>: 僅在 iPhone 本機計算使用時間，絕不讀取畫面內容或上傳全機 App 清單。</li>
+        <li><b>鎖定防護畫面 (<code>ManagedSettings</code>)</b>: 於單次觀看時間到、開啟一鍵即時鎖定或 LOCK 時間表運作期間，將所選 App 圖示變暗並顯示鎖定防護畫面。</li>
+        <li><b>Melto Plus 自動續訂方案 (StoreKit 2)</b>: 月費（<code>melto_plus_monthly</code>，NT$90）與年費（<code>melto_plus_yearly</code>，NT$590）定期訂閱（無免費試用期，實際價格依當地 App Store 幣別為準）完全由 Apple App Store 官方處理，絕不取得付款卡資訊。詳見<a href="terms-ios.html">服務條款</a>。</li>
+        <li><b>刪除帳號</b>: 可於<b>設定 → 帳號 · 紀錄備份 → 刪除帳號</b>立即永久刪除（含撤銷 Apple 授權權杖 <code>appleid.apple.com/auth/revoke</code>），或參閱<a href="account-deletion-ios.html">刪除帳號說明</a>。聯絡信箱: <a href="mailto:melto.tiansa@gmail.com">melto.tiansa@gmail.com</a></li>
       </ul>
     </section>
 
@@ -161,12 +164,13 @@
 
     <section lang="zh-Hans">
       <h1>iOS 隐私政策摘要 (简体中文)</h1>
-      <p class="meta">生效日期: 2026年12月22日 · Bundle ID: <code>app.melto</code></p>
-      <p><b>Melto</b> 的计时、一键锁定与今日 iPhone 各应用使用时长统计全部在 iPhone 本机完成。<b>登录为可选功能</b>，未登录时绝不向服务器发送任何数据；仅在使用 Apple、Kakao 或 Google 登录时，才会将账号标识与 Melto 备份保存至 Supabase, Inc.（首尔区域）。</p>
+      <p class="meta">生效日期: 2026年12月24日 · Bundle ID: <code>app.melto</code></p>
+      <p><b>Melto</b> 的单次计时、一键即时锁定、LOCK 时间表与今日 iPhone 各应用使用时长统计全部在 iPhone 本机完成。<b>登录为可选功能</b>，未登录时绝不向服务器发送任何数据；仅在使用 Apple、Kakao 或 Google 登录时（限 14 岁及以上），才会将账号标识与 Melto 备份保存至 Supabase, Inc.（首尔区域）。本应用不含任何第三方广告或追踪 SDK。</p>
       <ul>
-        <li><b>Apple 屏幕使用时间 (<code>FamilyControls</code> / <code>DeviceActivityReport</code>)</b>: 仅在 iPhone 本地统计使用时长，绝不读取屏幕内容或上传整机应用列表。</li>
-        <li><b>Melto Plus 自动续订服务</b>: 月度（<code>melto_plus_monthly</code>）与年度（<code>melto_plus_yearly</code>）订阅完全通过 Apple App Store（StoreKit 2）官方结算，绝不获取支付卡信息。详见<a href="terms-ios.html">服务条款</a>。</li>
-        <li><b>删除账户</b>: 可在<b>设置 → 账户 · 记录备份 → 删除账户</b>立即永久删除（含撤销 Apple 授权令牌，限 14 岁及以上）。联系邮箱: <a href="mailto:melto.tiansa@gmail.com">melto.tiansa@gmail.com</a></li>
+        <li><b>Apple 屏幕使用时间 (<code>FamilyControls</code> / <code>DeviceActivity</code> / <code>DeviceActivityReport</code>)</b>: 仅在 iPhone 本地统计使用时长，绝不读取屏幕内容或上传整机应用列表。</li>
+        <li><b>锁定屏蔽画面 (<code>ManagedSettings</code>)</b>: 在单次观看时间到达、开启一键即时锁定或 LOCK 时间表生效期间，将所选应用图标变暗并显示屏蔽提示画面。</li>
+        <li><b>Melto Plus 自动续订服务 (StoreKit 2)</b>: 月度（<code>melto_plus_monthly</code>，¥15）与年度（<code>melto_plus_yearly</code>，¥98）订阅（无免费试用期，实际价格以当地 App Store 币种为准）完全通过 Apple App Store 官方结算，绝不获取支付卡信息。详见<a href="terms-ios.html">服务条款</a>。</li>
+        <li><b>删除账户</b>: 可在<b>设置 → 账户 · 记录备份 → 删除账户</b>立即永久删除（含撤销 Apple 授权令牌 <code>appleid.apple.com/auth/revoke</code>），或查看<a href="account-deletion-ios.html">账户删除说明</a>。联系邮箱: <a href="mailto:melto.tiansa@gmail.com">melto.tiansa@gmail.com</a></li>
       </ul>
     </section>
   </main>
